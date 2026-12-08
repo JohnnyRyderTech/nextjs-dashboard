@@ -6,6 +6,7 @@ A full-stack financial dashboard built by following the official
 course at Laurea University of Applied Sciences.
 
 - **Live demo:** https://nextjs-dashboard-lac-five-72.vercel.app
+- **Demo video:** https://drive.google.com/file/d/1Jiq1Ot582CIHekNWgbpOlNoe7r6zHUu8/view?usp=sharing
 - **Test login:** `user@nextmail.com` / `123456` (sample data from the course)
 - **Author:** Johnny Kuoppala ([@JohnnyRyderTech](https://github.com/JohnnyRyderTech))
 
